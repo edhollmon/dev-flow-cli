@@ -1,5 +1,7 @@
 # flow
 
+![flow header](assets/header.png)
+
 A CLI tool for managing development teams and their projects, built with Go and [Cobra](https://github.com/spf13/cobra).
 
 `flow` lets you organize and track your development teams and their associated projects and repositories — all from the terminal. State is persisted locally so your configuration carries across sessions.
