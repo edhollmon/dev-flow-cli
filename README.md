@@ -51,6 +51,38 @@ flow team set-default my-team
 flow team remove my-team
 ```
 
+### Project commands
+
+Manage projects within a team. Projects can optionally be associated with a repository URL. All project commands default to the default team if `--team` is not specified.
+
+| Command | Description |
+|---|---|
+| `flow project add <name>` | Add a project to a team |
+| `flow project list` | List all projects in a team |
+| `flow project remove <name>` | Remove a project from a team |
+
+**Examples**
+
+```bash
+# Add a project to the default team
+flow project add my-service
+
+# Add a project with a repo URL
+flow project add my-service --repo https://github.com/org/my-service
+
+# Add a project to a specific team
+flow project add my-service --team backend
+
+# List projects in the default team
+flow project list
+
+# List projects in a specific team
+flow project list --team backend
+
+# Remove a project from the default team
+flow project remove my-service
+```
+
 ## Requirements
 
 - Go 1.25+

@@ -3,6 +3,7 @@ package cmd
 import (
 	"os"
 
+	"github.com/edhollmon/dev-flow-cli/cmd/project"
 	"github.com/edhollmon/dev-flow-cli/cmd/team"
 	"github.com/edhollmon/dev-flow-cli/store"
 	"github.com/spf13/cobra"
@@ -30,6 +31,7 @@ func NewRootCmd() *cobra.Command {
 	}
 
 	cmd.AddCommand(team.NewTeamCmd(&app.Store))
+	cmd.AddCommand(project.NewProjectCmd(&app.Store))
 	return cmd
 }
 
